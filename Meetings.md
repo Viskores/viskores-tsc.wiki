@@ -1,5 +1,6 @@
 This is a list of meetings of the Technical Steering Committee with links to the minutes.
 
+* [Meeting 2025‐10‐22](https://github.com/Viskores/viskores-tsc/wiki/Meeting-2025-10-22)
 * [Meeting 2025‐10‐08](https://github.com/Viskores/viskores-tsc/wiki/Meeting-2025%E2%80%9010%E2%80%9008)
 * [Meeting 2025‐09‐10](https://github.com/Viskores/viskores-tsc/wiki/Meeting-2025%E2%80%9009%E2%80%9010)
 * [Meeting 2025‐08‐27](https://github.com/Viskores/viskores-tsc/wiki/Meeting-2025%E2%80%9008%E2%80%9027)
